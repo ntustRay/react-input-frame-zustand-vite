@@ -12,6 +12,7 @@
     "deploy": "vite build && gh-pages -d dist"
   },
   "dependencies": {
+    "micro-cues": "https://codeload.github.com/ntustRay/micro-cues/tar.gz/6d575eb84a3906937a28043d9d2769fafa519b00",
     "@uiw/react-markdown-preview": "^5.1.2",
     "gh-pages": "^6.1.1",
     "react": "^18.3.1",

@@ -35,7 +35,7 @@ function App() {
               placeholder={'Text field'}
               value={text}
               onChange={(e) => textAreaOnChange(e)}
-              className="w-full border-2 border-black max-h-fit h-fit p-2"
+              className="mc-field w-full border-2 border-black max-h-fit h-fit p-2"
               ref={textAreaRef}
               style={{height: textAreaHeight + 'px'}}
             /> :
@@ -44,8 +44,8 @@ function App() {
             </p>}
         </div>
         <div id='right' className='flex flex-col shrink-0'>
-          <button onClick={toggleEdit} className='w-16 p-2 m-1 bg-blue-500 text-white rounded-sm'>Edit</button>
-          <button onClick={toggleResize} className='w-16 p-2 m-1 bg-blue-500 text-white rounded-sm'>Resize</button>
+          <button onClick={toggleEdit} className='mc-button w-16 p-2 m-1 bg-blue-500 text-white rounded-sm'>Edit</button>
+          <button onClick={toggleResize} className='mc-button w-16 p-2 m-1 bg-blue-500 text-white rounded-sm'>Resize</button>
         </div>
       </div>
     </div>
