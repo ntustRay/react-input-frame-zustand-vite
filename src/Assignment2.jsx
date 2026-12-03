@@ -23,12 +23,12 @@ function Assignment2() {
   return (
     <div className="assignment2">
       <button
-        className={`px-4 py-2 border border-black ${isStarted ? 'bg-green-500' : ''} hover:${isStarted ? 'bg-green-500' : 'bg-gray-200'} rounded-sm `}
+        className={`mc-button px-4 py-2 border border-black ${isStarted ? 'bg-green-500' : ''} hover:${isStarted ? 'bg-green-500' : 'bg-gray-200'} rounded-sm `}
         onClick={handleStartClick}>
         Start
       </button>
       <button
-        className="px-4 py-2 border border-black ml-4 hover:bg-gray-200 active:bg-gray-600 rounded-sm"
+        className="mc-button px-4 py-2 border border-black ml-4 hover:bg-gray-200 active:bg-gray-600 rounded-sm"
         onClick={handleEndClick}>
         End
       </button>
